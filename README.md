@@ -3,7 +3,7 @@
   <img src="https://api.visitorbadge.io/api/visitors?path=angelicisntreal&label=eyes&labelColor=D6AE72&countColor=D6AE72&style=flat"> 
   
 <p align="center">
-<img src="https://i.postimg.cc/X7B7Brvj/Untitled381-20261118152925.png" width=1000>
+<img src="https://file.garden/arNNp9xjs_CNywgt/Untitled381_20261130032051.png" width=1000>
 
 
 <a href="https://www.tiktok.com/@angelicisntreal"><img src="https://i.postimg.cc/PxBmDKcL/Untitled386-20261118171556-(2).png"></a>
