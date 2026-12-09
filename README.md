@@ -3,7 +3,7 @@
   <img src="https://api.visitorbadge.io/api/visitors?path=angelicisntreal&label=eyes&labelColor=D6AE72&countColor=D6AE72&style=flat"> 
   
 <p align="center">
-<img src="https://file.garden/arNNp9xjs_CNywgt/Untitled381_20261130032051.png" width=1000>
+<img src="https://i.postimg.cc/5tYMvYL9/banner-1.png" width=1000>
 
 
 <a href="https://www.tiktok.com/@angelicisntreal"><img src="https://i.postimg.cc/PxBmDKcL/Untitled386-20261118171556-(2).png"></a>
@@ -11,7 +11,7 @@
 
 
 <p align="center">
-<img src="https://i.postimg.cc/nLXj1Bqh/Untitled388-20261118181953.png" width=1000>
+<img src="https://i.postimg.cc/W4FPrFg2/divider-1.png" width=1000>
 </div>
 
 <p align="center"><img src="https://i.postimg.cc/m2mJ4j4C/Untitled384-20261118153306-(2).png" alt="awaw" align="left"></p>
@@ -72,5 +72,5 @@ ${\color{#debfff}{\textsf{I really like shim gts and angelic slots...}}}$<br></p
 </details></td></table>
 
 <p align="center">
-<img src="https://file.garden/arNNp9xjs_CNywgt/Untitled391_20261122134132.png" width=700>
+<img src="https://i.postimg.cc/DzJKsJLv/bottom-1.png" width=1000>
 </div>
